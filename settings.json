@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "MCIdosJavaBR.aternos.me:29181",
+    "port": 29181,
     "version": "",
     "try-creative": false
   },
